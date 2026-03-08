@@ -55,34 +55,34 @@ int main()
         }
 
         float tarifa;
-        const char *tipo;
+        const char *tipo_de_tarifa;
 
         if (consumo <= 150)
         {
             tarifa = TARIFA_REDUCIDA;
-            tipo = "REDUCIDA";
+            tipo_de_tarifa = "REDUCIDA";
             printf("Se aplica TARIFA REDUCIDA DE $%.2f por kWh.\n", tarifa);
         }
         else if (consumo <= 300)
         {
             tarifa = TARIFA_INTERMEDIA;
-            tipo = "INTERMEDIA";
+            tipo_de_tarifa = "INTERMEDIA";
             printf("Se aplica TARIFA INTERMEDIA DE $%.2f por kWh.\n", tarifa);
         }
         else
         {
             tarifa = TARIFA_ALTA;
-            tipo = "ALTA";
+            tipo_de_tarifa = "ALTA";
             printf("Se aplica TARIFA ALTA DE $%.2f por kWh.\n", tarifa);
         }
 
-        float monto = consumo * tarifa;
+        float pago = consumo * tarifa;
 
         printf("\n----- FACTURA GENERADA -----\n");
         printf("Cliente: %s", nombre_cliente);
         printf("Consumo: %d kWh\n", consumo);
-        printf("Tarifa: %s\n", tipo);
-        printf("TOTAL A PAGAR: $%.2f\n", monto);
+        printf("Tarifa: %s\n", tipo_de_tarifa);
+        printf("TOTAL A PAGAR: $%.2f\n", pago);
         printf("-------------------\n");
 
       
